@@ -2084,3 +2084,11 @@ body > section:nth-of-type(even) {
     var(--pattern),
     linear-gradient(160deg, var(--bg) 0%, var(--bg-mid) 50%, var(--bg-end) 100%);
 }
+
+@media (max-width: 860px) {
+  nav .bar.glass {
+    background: rgba(255, 255, 255, 0.18);
+    -webkit-backdrop-filter: blur(10px) saturate(130%);
+    backdrop-filter: blur(10px) saturate(130%);
+  }
+}
