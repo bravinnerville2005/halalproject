@@ -2092,3 +2092,9 @@ body > section:nth-of-type(even) {
     backdrop-filter: blur(10px) saturate(130%);
   }
 }
+
+.stat.glass {
+  background: rgba(255, 255, 255, 0.16);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  backdrop-filter: blur(14px) saturate(140%);
+}
