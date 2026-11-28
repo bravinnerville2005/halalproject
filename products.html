@@ -4,20 +4,20 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Products | Hilman Halal Foods</title>
-    <meta name="description" content="Chilled lamb, goat and beef, plus fresh fruits and vegetables, all Halal-certified." />
+    <meta name="description" content="Chilled lamb, goat and beef, plus fresh fruits and vegetables, all Halal-certified. Request a quote for your market." />
     <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#0d2616" />
-    <link rel="canonical" href="https://hilmanhalal.co.ke/products.html" />
+    <link rel="canonical" href="https://hilmanhalal.co.ke/products" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Hilman Halal Foods" />
     <meta property="og:title" content="Products | Hilman Halal Foods" />
-    <meta property="og:description" content="Chilled lamb, goat and beef, plus fresh fruits and vegetables, all Halal-certified." />
-    <meta property="og:url" content="https://hilmanhalal.co.ke/products.html" />
+    <meta property="og:description" content="Chilled lamb, goat and beef, plus fresh fruits and vegetables, all Halal-certified. Request a quote for your market." />
+    <meta property="og:url" content="https://hilmanhalal.co.ke/products" />
     <meta property="og:image" content="https://hilmanhalal.co.ke/images/logo.png" />
     <meta property="og:image:alt" content="Hilman Halal Foods logo" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Products | Hilman Halal Foods" />
-    <meta name="twitter:description" content="Chilled lamb, goat and beef, plus fresh fruits and vegetables, all Halal-certified." />
+    <meta name="twitter:description" content="Chilled lamb, goat and beef, plus fresh fruits and vegetables, all Halal-certified. Request a quote for your market." />
     <meta name="twitter:image" content="https://hilmanhalal.co.ke/images/logo.png" />
     <link rel="icon" type="image/png" href="/images/logo.png" />
     <link rel="apple-touch-icon" href="/images/logo.png" />
@@ -33,16 +33,16 @@
     <!-- NAVBAR -->
     <nav>
       <div class="bar glass">
-        <a class="brand" href="index.html"><img src="images/logo.png" alt="Hilman Halal Foods logo" />Hilman Halal</a>
+        <a class="brand" href="/"><img src="images/logo.png" alt="Hilman Halal Foods logo" />Hilman Halal</a>
         <div class="links" id="nav-links">
-          <a href="about.html">About</a>
-          <a href="products.html" class="active">Products</a>
-          <a href="sourcing.html">Sourcing</a>
-          <a href="global-reach.html">Global Reach</a>
-          <a href="sustainability.html">Sustainability</a>
-          <a href="gallery.html">Gallery</a>
+          <a href="/about">About</a>
+          <a href="/products" class="active">Products</a>
+          <a href="/sourcing">Sourcing</a>
+          <a href="/global-reach">Global Reach</a>
+          <a href="/sustainability">Sustainability</a>
+          <a href="/gallery">Gallery</a>
         </div>
-        <a class="btn pri" href="contact.html">Contact Us</a>
+        <a class="btn pri" href="/contact">Contact Us</a>
         <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
       </div>
     </nav>
@@ -85,7 +85,7 @@
             <article class="glass card ask">
               <h3>Need something specific?</h3>
               <p>Tell us your requirements and we’ll build the order around them.</p>
-              <a class="btn pri" href="contact.html">Get in Touch</a>
+              <a class="btn pri" href="/contact">Get in Touch</a>
             </article>
           </div>
         </div>
@@ -161,7 +161,7 @@
           var label = names[card.dataset.type] + (breed ? " - " + breed : "");
           var a = document.createElement("a");
           a.className = "btn pri btn-sm";
-          a.href = "contact.html?quote=" + encodeURIComponent(label);
+          a.href = "/contact?quote=" + encodeURIComponent(label);
           a.textContent = "Request Quote";
           card.querySelector(".tx").appendChild(a);
         });
