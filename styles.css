@@ -2246,8 +2246,32 @@ nav .bar.glass {
 .stat.glass {
   background: rgba(255, 255, 255, 0.1);
 }
-.orbs { background: none; }
-body {
-  background: linear-gradient(180deg, #9caf88 0%, #94a681 35%, #7a4a58 75%, #5a1228 100%);
+
+.orbs { display: none; }
+body { background: #899d76; }
+
+main {
+  padding-bottom: 90px;
+  background:
+    radial-gradient(800px 520px at 100% 78%, rgba(122, 31, 61, 0.3), transparent 65%),
+    radial-gradient(700px 520px at 0% 62%, rgba(122, 31, 61, 0.22), transparent 65%),
+    radial-gradient(700px 480px at 100% 34%, rgba(122, 31, 61, 0.12), transparent 65%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cpath d='M32 0 64 32 32 64 0 32Z' fill='none' stroke='%232f4a2c' stroke-opacity='0.12' stroke-width='1'/%3E%3C/svg%3E"),
+    linear-gradient(180deg, rgba(122, 31, 61, 0) 0%, rgba(122, 31, 61, 0) 25%, rgba(122, 31, 61, 0.14) 65%, rgba(122, 31, 61, 0.3) 100%),
+    linear-gradient(180deg, #899d76 0%, #92a57f 28%, #a8b895 62%, #bccbab 100%);
+}
+main > section + section { border-top: 1px solid rgba(122, 31, 61, 0.16); }
+
+.site-footer {
+  margin-top: 0;
+  background: linear-gradient(180deg, #a8978a 0%, #8b3a52 30%, #55162b 66%, #2a0814 100%);
+  border-top: 0;
 }
 
+.card,
+.val,
+.step { border-top: 3px solid #7a1f3d; }
+
+@media (max-width: 600px) {
+  main { padding-bottom: 60px; }
+}
