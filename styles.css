@@ -2257,3 +2257,34 @@ nav .bar.glass {
     --wine-deep: color-mix(in srgb, #5a1228 calc((1 - var(--p)) * 100%), #2f0716);
   }
 }
+.site-footer {
+  margin-top: 40px;
+  padding: 20px 0 22px;
+}
+.sf-grid { gap: 20px 28px; }
+.sf-logo { margin-bottom: 8px; }
+.sf-logo img { height: 36px; }
+.sf-about p {
+  margin-bottom: 8px;
+  line-height: 1.45;
+  font-size: 0.78rem;
+}
+.site-footer h4 { margin-bottom: 6px; }
+.sf-contact li { margin-bottom: 3px; }
+.sf-links li { margin-bottom: 3px; }
+.sf-pills {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+}
+.sf-pills span { padding: 5px 8px; font-size: 0.7rem; }
+.sf-bottom {
+  margin-top: 12px;
+  padding: 10px 76px 0 0;
+  gap: 4px 16px;
+}
+
+@media (max-width: 900px) {
+  .site-footer { margin-top: 30px; }
+  .sf-grid { gap: 14px; }
+  .sf-pills { grid-template-columns: repeat(2, 1fr); }
+}
