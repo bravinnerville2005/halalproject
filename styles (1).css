@@ -2189,3 +2189,20 @@ nav .bar.glass {
 .site-footer h4 { color: #e3c07b; }
 .sf-ico { stroke: #e3c07b; }
 .site-footer a:hover { color: #e3c07b; }
+main > section:nth-of-type(even),
+body > section:nth-of-type(even) {
+  --text: #f7efe9;
+  --muted: #e4d3d3;
+  --lime: #e3c07b;
+  --glass: rgba(255, 255, 255, 0.1);
+  --glass2: rgba(255, 255, 255, 0.18);
+  --edge: rgba(255, 255, 255, 0.28);
+  color: var(--text);
+  background: linear-gradient(135deg, #6e1f3a, #4e1226);
+}
+main > section:nth-of-type(even) .btn.pri,
+body > section:nth-of-type(even) .btn.pri {
+  background: linear-gradient(135deg, #e3c07b, #c9a45a);
+  color: #2a0a14;
+  box-shadow: none;
+}
