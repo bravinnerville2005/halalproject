@@ -2246,3 +2246,11 @@ nav .bar.glass {
 .stat.glass {
   background: rgba(255, 255, 255, 0.1);
 }
+.orbs {
+  background:
+    radial-gradient(800px 600px at 100% 0%, rgba(122, 31, 61, 0.42), transparent 62%),
+    radial-gradient(700px 520px at 0% 100%, rgba(122, 31, 61, 0.3), transparent 62%),
+    radial-gradient(900px 600px at 50% 50%, rgba(111, 138, 98, 0.35), transparent 70%),
+    #899d76;
+}
+
