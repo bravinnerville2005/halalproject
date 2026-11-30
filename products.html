@@ -24,6 +24,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Pacifico&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
+    <style>.breed .im{background:linear-gradient(135deg,rgba(122,31,61,.22),rgba(111,138,98,.45))}</style>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
     <meta name="google-site-verification" content="ygTqSy9gdTF39huYRkFy2TIrB8ZRIUKSAJeIRa8NMeo" />
   </head>
@@ -104,21 +105,120 @@
 
           <div class="grid">
 
-            <!-- GOATS (6) -->
-            <article class="glass card breed" data-type="goat"><div class="im"><img src="images/galla.jpeg" alt="Galla goat" loading="lazy"><div class="tx"><span class="chip">Goat</span><h3>Galla</h3><p>Galla dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p></div></article>
-            <article class="glass card breed" data-type="goat"><div class="im"></div><div class="tx"><span class="chip">Goat</span><h3>Dolor Sit</h3><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</p></div></article>
-            <article class="glass card breed" data-type="goat"><div class="im"></div><div class="tx"><span class="chip">Goat</span><h3>Amet Elit</h3><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.</p></div></article>
-           
-            <!-- SHEEP (6, hidden until clicked) -->
-            <article class="glass card breed hide" data-type="sheep"><div class="im"></div><div class="tx"><span class="chip">Sheep</span><h3>Merino</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p></div></article>
-            <article class="glass card breed hide" data-type="sheep"><div class="im"></div><div class="tx"><span class="chip">Sheep</span><h3>Magna Aliqua</h3><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</p></div></article>
-            <article class="glass card breed hide" data-type="sheep"><div class="im"></div><div class="tx"><span class="chip">Sheep</span><h3>Ut Enim</h3><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.</p></div></article>
-            
-            <!-- COWS (6, hidden until clicked) -->
-            <article class="glass card breed hide" data-type="cattle"><div class="im"></div><div class="tx"><span class="chip">Cattle</span><h3>Sahiwal</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p></div></article>
-            <article class="glass card breed hide" data-type="cattle"><div class="im"></div><div class="tx"><span class="chip">Cattle</span><h3>Nisi Aliquip</h3><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</p></div></article>
-            <article class="glass card breed hide" data-type="cattle"><div class="im"></div><div class="tx"><span class="chip">Cattle</span><h3>Commodo Duis</h3><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.</p></div></article>
-           
+            <!-- ========== GOAT ========== -->
+
+            <!-- GOAT 1: upload the photo as images/goat-1.jpg, then change the name, description and alt text -->
+            <article class="glass card breed" data-type="goat">
+              <div class="im">
+                <img src="images/goat-1.jpg" alt="Galla goat" loading="lazy" onerror="this.remove()" />
+              </div>
+              <div class="tx">
+                <span class="chip">Goat</span>
+                <h3>Galla</h3>
+                <p>Add a short description of this breed here.</p>
+              </div>
+            </article>
+
+            <!-- GOAT 2: upload the photo as images/goat-2.jpg, then change the name, description and alt text -->
+            <article class="glass card breed" data-type="goat">
+              <div class="im">
+                <img src="images/goat-2.jpg" alt="Goat breed 2" loading="lazy" onerror="this.remove()" />
+              </div>
+              <div class="tx">
+                <span class="chip">Goat</span>
+                <h3>Breed name</h3>
+                <p>Add a short description of this breed here.</p>
+              </div>
+            </article>
+
+            <!-- GOAT 3: upload the photo as images/goat-3.jpg, then change the name, description and alt text -->
+            <article class="glass card breed" data-type="goat">
+              <div class="im">
+                <img src="images/goat-3.jpg" alt="Goat breed 3" loading="lazy" onerror="this.remove()" />
+              </div>
+              <div class="tx">
+                <span class="chip">Goat</span>
+                <h3>Breed name</h3>
+                <p>Add a short description of this breed here.</p>
+              </div>
+            </article>
+
+            <!-- ========== SHEEP ========== -->
+
+            <!-- SHEEP 1: upload the photo as images/sheep-1.jpg, then change the name, description and alt text -->
+            <article class="glass card breed hide" data-type="sheep">
+              <div class="im">
+                <img src="images/sheep-1.jpg" alt="Merino sheep" loading="lazy" onerror="this.remove()" />
+              </div>
+              <div class="tx">
+                <span class="chip">Sheep</span>
+                <h3>Merino</h3>
+                <p>Add a short description of this breed here.</p>
+              </div>
+            </article>
+
+            <!-- SHEEP 2: upload the photo as images/sheep-2.jpg, then change the name, description and alt text -->
+            <article class="glass card breed hide" data-type="sheep">
+              <div class="im">
+                <img src="images/sheep-2.jpg" alt="Sheep breed 2" loading="lazy" onerror="this.remove()" />
+              </div>
+              <div class="tx">
+                <span class="chip">Sheep</span>
+                <h3>Breed name</h3>
+                <p>Add a short description of this breed here.</p>
+              </div>
+            </article>
+
+            <!-- SHEEP 3: upload the photo as images/sheep-3.jpg, then change the name, description and alt text -->
+            <article class="glass card breed hide" data-type="sheep">
+              <div class="im">
+                <img src="images/sheep-3.jpg" alt="Sheep breed 3" loading="lazy" onerror="this.remove()" />
+              </div>
+              <div class="tx">
+                <span class="chip">Sheep</span>
+                <h3>Breed name</h3>
+                <p>Add a short description of this breed here.</p>
+              </div>
+            </article>
+
+            <!-- ========== CATTLE ========== -->
+
+            <!-- CATTLE 1: upload the photo as images/cattle-1.jpg, then change the name, description and alt text -->
+            <article class="glass card breed hide" data-type="cattle">
+              <div class="im">
+                <img src="images/cattle-1.jpg" alt="Sahiwal cattle" loading="lazy" onerror="this.remove()" />
+              </div>
+              <div class="tx">
+                <span class="chip">Cattle</span>
+                <h3>Sahiwal</h3>
+                <p>Add a short description of this breed here.</p>
+              </div>
+            </article>
+
+            <!-- CATTLE 2: upload the photo as images/cattle-2.jpg, then change the name, description and alt text -->
+            <article class="glass card breed hide" data-type="cattle">
+              <div class="im">
+                <img src="images/cattle-2.jpg" alt="Cattle breed 2" loading="lazy" onerror="this.remove()" />
+              </div>
+              <div class="tx">
+                <span class="chip">Cattle</span>
+                <h3>Breed name</h3>
+                <p>Add a short description of this breed here.</p>
+              </div>
+            </article>
+
+            <!-- CATTLE 3: upload the photo as images/cattle-3.jpg, then change the name, description and alt text -->
+            <article class="glass card breed hide" data-type="cattle">
+              <div class="im">
+                <img src="images/cattle-3.jpg" alt="Cattle breed 3" loading="lazy" onerror="this.remove()" />
+              </div>
+              <div class="tx">
+                <span class="chip">Cattle</span>
+                <h3>Breed name</h3>
+                <p>Add a short description of this breed here.</p>
+              </div>
+            </article>
+
           </div>
         </div>
       </section>
