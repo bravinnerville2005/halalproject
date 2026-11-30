@@ -2074,34 +2074,34 @@ body > section:nth-of-type(even) {
 
 :root:root {
   color-scheme: dark;
-  --bg: #082e24;
-  --bg-mid: #0b3d2e;
-  --bg-end: #11553f;
+  --bg: #0e2d1a;
+  --bg-mid: #123821;
+  --bg-end: #1a4a2b;
   --green: #1f5c2e;
-  --lime: #e8d9b5;
-  --wine: #6b1a32;
-  --wine-bright: #8a2444;
-  --wine-deep: #4a1022;
-  --champagne: #d9c7a0;
-  --champagne-soft: #e8d9b5;
+  --lime: #7ac92f;
+  --copper: #b8672e;
+  --copper-bright: #d07a3a;
+  --copper-deep: #8a4a1f;
+  --copper-soft: #e8a46a;
+  --sand: #e8cfa6;
   --text: #f6f1e3;
-  --muted: #d0dccf;
+  --muted: #d6dccb;
   --glass: rgba(255, 255, 255, 0.1);
   --glass2: rgba(255, 255, 255, 0.18);
-  --edge: rgba(217, 199, 160, 0.28);
+  --edge: rgba(232, 207, 166, 0.26);
   --shadow: 0 18px 44px rgba(0, 0, 0, 0.35);
-  --scrim: rgba(3, 20, 15, 0.5);
-  --orb-a: 0.5;
-  --orb-b: 0.65;
-  --band: rgba(107, 26, 50, 0.08);
-  --pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cpath d='M32 0 64 32 32 64 0 32Z' fill='none' stroke='%23d9c7a0' stroke-opacity='0.06' stroke-width='1'/%3E%3C/svg%3E");
+  --scrim: rgba(5, 18, 10, 0.5);
+  --orb-a: 0.55;
+  --orb-b: 0.7;
+  --band: rgba(184, 103, 46, 0.06);
+  --pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cpath d='M32 0 64 32 32 64 0 32Z' fill='none' stroke='%23e8cfa6' stroke-opacity='0.06' stroke-width='1'/%3E%3C/svg%3E");
 }
 
 .orbs {
   background:
-    radial-gradient(900px 560px at 100% 0%, rgba(107, 26, 50, 0.38), transparent 62%),
-    radial-gradient(900px 620px at 0% 100%, rgba(107, 26, 50, 0.28), transparent 62%),
-    radial-gradient(800px 560px at 50% 45%, rgba(24, 130, 96, 0.3), transparent 70%),
+    radial-gradient(900px 560px at 100% 0%, rgba(184, 103, 46, 0.32), transparent 62%),
+    radial-gradient(1000px 620px at 0% 100%, rgba(122, 201, 47, 0.14), transparent 62%),
+    radial-gradient(800px 560px at 50% 45%, rgba(31, 92, 46, 0.45), transparent 70%),
     var(--pattern),
     linear-gradient(160deg, var(--bg) 0%, var(--bg-mid) 50%, var(--bg-end) 100%);
 }
@@ -2111,41 +2111,42 @@ body > section:nth-of-type(even) {
 .breed-filters button.on,
 .hub-tabs button.on,
 .qf-chip input:checked + label {
-  background: linear-gradient(135deg, var(--wine-bright), var(--wine-deep));
+  background: linear-gradient(135deg, var(--copper-bright), var(--copper-deep));
   color: #fff;
-  border-color: rgba(217, 199, 160, 0.4);
-  box-shadow: 0 8px 22px rgba(74, 16, 34, 0.5);
+  border-color: rgba(232, 207, 166, 0.35);
+  box-shadow: 0 8px 22px rgba(138, 74, 31, 0.5);
 }
-.btn.pri:hover { box-shadow: 0 14px 34px rgba(138, 36, 68, 0.55); }
-.lightbox button:hover { color: #0b1a0c; }
+.btn.pri:hover { box-shadow: 0 14px 34px rgba(208, 122, 58, 0.55); }
 
 .ico,
 .cold-ico,
 .qf-ico-wrap:not(.wa),
 .qf-done .check {
-  background: linear-gradient(135deg, var(--wine-bright), var(--wine-deep));
+  background: linear-gradient(135deg, var(--copper-bright), var(--copper-deep));
   color: #fff;
 }
-.chip,
-.cold-badge {
-  background: rgba(107, 26, 50, 0.4);
-  border-color: rgba(217, 199, 160, 0.45);
-  color: var(--champagne-soft);
-}
-.qf-field input:focus,
-.qf-field textarea:focus { box-shadow: 0 0 0 4px rgba(217, 199, 160, 0.2); }
 
+h2 em,
+.eyebrow,
+.stat b,
+.val h3,
+.step .n,
+.cinfo small,
+.qf-info small,
+.cold-label,
+.hero h1 em,
 .links a:hover,
-.links a.active { color: var(--champagne-soft); }
+.links a.active { color: var(--copper-soft); }
+.hero .tag { color: var(--sand); }
 
 .site-footer {
-  color: #e2e8dc;
-  background: linear-gradient(180deg, transparent 0%, rgba(74, 16, 34, 0.7) 30%, #2a0a16 70%, #14050b 100%);
-  border-top: 2px solid rgba(217, 199, 160, 0.6);
+  color: #e0e6d8;
+  background: linear-gradient(180deg, transparent 0%, rgba(10, 26, 15, 0.75) 30%, #08150c 68%, #1b0f08 100%);
+  border-top: 2px solid rgba(208, 122, 58, 0.8);
 }
-.site-footer h4 { color: var(--champagne-soft); }
-.sf-ico { stroke: var(--champagne); }
-.site-footer a:hover { color: var(--champagne-soft); }
+.site-footer h4 { color: var(--copper-soft); }
+.sf-ico { stroke: var(--copper-soft); }
+.site-footer a:hover { color: var(--copper-soft); }
 .site-footer strong { color: var(--text); }
 
 @media (max-width: 860px) {
