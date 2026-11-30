@@ -2074,79 +2074,53 @@ body > section:nth-of-type(even) {
 
 :root:root {
   color-scheme: dark;
-  --bg: #0e2d1a;
-  --bg-mid: #123821;
-  --bg-end: #1a4a2b;
+  --bg: #0b1f3a;
+  --bg-mid: #0e2a4d;
+  --bg-end: #12335c;
   --green: #1f5c2e;
   --lime: #7ac92f;
-  --copper: #b8672e;
-  --copper-bright: #d07a3a;
-  --copper-deep: #8a4a1f;
-  --copper-soft: #e8a46a;
-  --sand: #e8cfa6;
-  --text: #f6f1e3;
-  --muted: #d6dccb;
-  --glass: rgba(255, 255, 255, 0.1);
-  --glass2: rgba(255, 255, 255, 0.18);
-  --edge: rgba(232, 207, 166, 0.26);
-  --shadow: 0 18px 44px rgba(0, 0, 0, 0.35);
-  --scrim: rgba(5, 18, 10, 0.5);
-  --orb-a: 0.55;
-  --orb-b: 0.7;
-  --band: rgba(184, 103, 46, 0.06);
-  --pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cpath d='M32 0 64 32 32 64 0 32Z' fill='none' stroke='%23e8cfa6' stroke-opacity='0.06' stroke-width='1'/%3E%3C/svg%3E");
+  --text: #f4f7f2;
+  --muted: #c9d5e4;
+  --glass: rgba(255, 255, 255, 0.09);
+  --glass2: rgba(255, 255, 255, 0.16);
+  --edge: rgba(190, 212, 240, 0.24);
+  --shadow: 0 18px 44px rgba(0, 0, 0, 0.38);
+  --scrim: rgba(4, 12, 26, 0.5);
+  --orb-a: 0.3;
+  --orb-b: 0.38;
+  --band: rgba(255, 255, 255, 0.04);
+  --pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cpath d='M32 0 64 32 32 64 0 32Z' fill='none' stroke='white' stroke-opacity='0.05' stroke-width='1'/%3E%3C/svg%3E");
 }
 
 .orbs {
   background:
-    radial-gradient(900px 560px at 100% 0%, rgba(184, 103, 46, 0.32), transparent 62%),
-    radial-gradient(1000px 620px at 0% 100%, rgba(122, 201, 47, 0.14), transparent 62%),
-    radial-gradient(800px 560px at 50% 45%, rgba(31, 92, 46, 0.45), transparent 70%),
+    radial-gradient(900px 560px at 100% 0%, rgba(122, 201, 47, 0.2), transparent 62%),
+    radial-gradient(900px 640px at 0% 100%, rgba(31, 92, 46, 0.4), transparent 62%),
+    radial-gradient(800px 560px at 50% 45%, rgba(40, 110, 200, 0.25), transparent 70%),
     var(--pattern),
     linear-gradient(160deg, var(--bg) 0%, var(--bg-mid) 50%, var(--bg-end) 100%);
 }
+.orbs i { opacity: 0.3; }
+.orbs i:nth-child(2) { opacity: 0.38; }
+.orbs i:nth-child(3) { opacity: 0.25; }
+.orbs::after { opacity: 0.18; }
 
-.btn.pri,
-.filters button.on,
-.breed-filters button.on,
-.hub-tabs button.on,
-.qf-chip input:checked + label {
-  background: linear-gradient(135deg, var(--copper-bright), var(--copper-deep));
-  color: #fff;
-  border-color: rgba(232, 207, 166, 0.35);
-  box-shadow: 0 8px 22px rgba(138, 74, 31, 0.5);
-}
-.btn.pri:hover { box-shadow: 0 14px 34px rgba(208, 122, 58, 0.55); }
-
-.ico,
-.cold-ico,
-.qf-ico-wrap:not(.wa),
-.qf-done .check {
-  background: linear-gradient(135deg, var(--copper-bright), var(--copper-deep));
-  color: #fff;
+.hero::after {
+  background: linear-gradient(180deg, rgba(8, 20, 40, 0.55), rgba(8, 20, 40, 0.15) 45%, var(--bg));
 }
 
-h2 em,
-.eyebrow,
-.stat b,
-.val h3,
-.step .n,
-.cinfo small,
-.qf-info small,
-.cold-label,
-.hero h1 em,
-.links a:hover,
-.links a.active { color: var(--copper-soft); }
-.hero .tag { color: var(--sand); }
+.chain-panel {
+  background: rgba(4, 14, 28, 0.85);
+  border-color: rgba(122, 201, 47, 0.35);
+}
+.lightbox { background: rgba(4, 10, 20, 0.75); }
+.g-item figcaption { background: rgba(8, 18, 34, 0.55); }
 
 .site-footer {
-  color: #e0e6d8;
-  background: linear-gradient(180deg, transparent 0%, rgba(10, 26, 15, 0.75) 30%, #08150c 68%, #1b0f08 100%);
-  border-top: 2px solid rgba(208, 122, 58, 0.8);
+  color: #d4deea;
+  background: linear-gradient(180deg, transparent 0%, rgba(5, 15, 30, 0.75) 30%, #040b16 70%, #02060c 100%);
+  border-top: 2px solid rgba(122, 201, 47, 0.7);
 }
-.site-footer h4 { color: var(--copper-soft); }
-.sf-ico { stroke: var(--copper-soft); }
-.site-footer a:hover { color: var(--copper-soft); }
 .site-footer strong { color: var(--text); }
 
 @media (max-width: 860px) {
@@ -2157,7 +2131,7 @@ h2 em,
   }
 }
 .stat.glass {
-  background: rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.11);
   -webkit-backdrop-filter: blur(14px) saturate(140%);
   backdrop-filter: blur(14px) saturate(140%);
 }
