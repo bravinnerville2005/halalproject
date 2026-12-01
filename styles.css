@@ -2267,3 +2267,30 @@ nav .bar.glass {
   .sf-grid { gap: 14px; }
   .sf-pills { grid-template-columns: repeat(2, 1fr); }
 }
+
+nav .bar.glass {
+  -webkit-backdrop-filter: blur(5px) saturate(125%);
+  backdrop-filter: blur(5px) saturate(125%);
+}
+
+.hero .hero-card {
+  background: rgba(20, 30, 22, 0.12);
+  -webkit-backdrop-filter: blur(5px) saturate(125%);
+  backdrop-filter: blur(5px) saturate(125%);
+}
+@media (max-width: 860px) {
+  .hero .hero-card {
+    -webkit-backdrop-filter: blur(3px);
+    backdrop-filter: blur(3px);
+  }
+}
+
+.hero .btn.sec {
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+
+.stat.glass {
+  -webkit-backdrop-filter: blur(8px) saturate(130%);
+  backdrop-filter: blur(8px) saturate(130%);
+}
