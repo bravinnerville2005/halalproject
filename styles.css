@@ -2295,4 +2295,7 @@ nav .bar.glass {
   backdrop-filter: blur(8px) saturate(130%);
 }
 
-
+.site-footer {
+  background: #5a1228;
+  border-top: 2px solid #8a2444;
+}
