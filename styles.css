@@ -2299,3 +2299,36 @@ nav .bar.glass {
   background: #5a1228;
   border-top: 2px solid #8a2444;
 }
+
+.links a { position: relative; }
+.links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+.links a:hover::after { transform: scaleX(1); }
+.links a.active::after {
+  height: 3px;
+  transform: scaleX(1);
+}
+
+nav .btn.pri.active {
+  outline: 2px solid rgba(255, 255, 255, 0.65);
+  outline-offset: 3px;
+}
+
+@media (max-width: 860px) {
+  .links a::after {
+    left: 16px;
+    right: 16px;
+    bottom: 8px;
+  }
+}
